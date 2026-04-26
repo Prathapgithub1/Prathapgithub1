@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I'm Prathap Kunarapu
 
-<!--
-**Prathapgithub1/Prathapgithub1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Backend Engineer | Node.js | TypeScript | PostgreSQL | System Design
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+* 💻 Backend Developer with experience in Node.js & TypeScript
+* 🛠️ Building scalable REST APIs & microservices
+* 📊 Currently mastering PostgreSQL & system design
+* ⚡ Passionate about performance optimization and clean architecture
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Backend**
+
+* Node.js, TypeScript, JavaScript
+
+**Databases**
+
+* PostgreSQL, MongoDB, Prisma ORM
+
+**Frontend**
+
+* React, Redux
+
+**DevOps & Tools**
+
+* Docker, AWS, CI/CD, Git
+
+---
+
+## 🚀 Current Focus
+
+* 🔹 PostgreSQL Advanced Queries & Optimization
+* 🔹 System Design (scalable backend systems)
+* 🔹 Real-world backend projects
+
+---
+
+## 📌 Featured Project
+
+🔗 PostgreSQL Week 1 – SQL Mastery
+https://github.com/Prathapgithub1/postgresql-week1-mastery
+
+---
+
+## 📫 Connect With Me
+
+* LinkedIn: https://linkedin.com/in/your-link
+* GitHub: https://github.com/Prathapgithub1
+
+---
+
+⭐ Always learning. Always building.
