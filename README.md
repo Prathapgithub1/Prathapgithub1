@@ -31,7 +31,7 @@
 ```typescript
 const prathap = {
   role:       "Backend Engineer",
-  experience: "2.6+ years",
+  experience: "3 years",
   location:   "India 🇮🇳",
   stack:      ["Node.js", "TypeScript", "PostgreSQL", "MongoDB"],
   currentFocus: [
